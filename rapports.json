@@ -1,9 +1,5 @@
 [
   {
-    "slug": "suivi-projets",
-    "sous_titre": "Formulaire, Planner, export quotidien, puis Power BI"
-  },
-  {
     "slug": "boutique-football-ventes-clients",
     "sous_titre": "5 pages, du chiffre du jour au détail par produit, client et canal"
   },
@@ -22,5 +18,9 @@
   {
     "slug": "monster-under-the-bed-moved",
     "sous_titre": "Une page : ce qui faisait peur à 105 personnes, enfants puis adultes"
+  },
+  {
+    "slug": "second-earth-telescope",
+    "sous_titre": "3 pages, des 6 470 planètes connues aux 18 candidates à viser"
   }
 ]
